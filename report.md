@@ -1,0 +1,3 @@
+# Lab 1 Report
+
+In this lab, I learned how to initialize a Git repository and manage version control effectively using branches. I practiced the semantic structure of HTML5, ensuring that content is organized logically using tags like <header>, <nav>, and <main> rather than generic divs. Additionally, I learned how to deploy a live version of a site using GitHub Pages directly from the repository settings.
